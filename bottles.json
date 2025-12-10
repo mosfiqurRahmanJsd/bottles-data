@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "HydroFlow 1L",
+    "capacity": "1L",
+    "material": "Stainless Steel",
+    "price": 24.99,
+    "color": "Blue",
+    "suitableFor": "hot & cold",
+    "image": "https://via.placeholder.com/150?text=HydroFlow+1L"
+  },
+  {
+    "id": 2,
+    "name": "EcoSip 750ml",
+    "capacity": "750ml",
+    "material": "BPA-free Plastic",
+    "price": 12.49,
+    "color": "Green",
+    "suitableFor": "cold",
+    "image": "https://via.placeholder.com/150?text=EcoSip+750ml"
+  },
+  {
+    "id": 3,
+    "name": "AquaPro Insulated",
+    "capacity": "900ml",
+    "material": "Double-wall Steel",
+    "price": 29.99,
+    "color": "Black",
+    "suitableFor": "hot & cold",
+    "image": "https://via.placeholder.com/150?text=AquaPro+Insulated"
+  },
+  {
+    "id": 4,
+    "name": "ClearSpring Sports Bottle",
+    "capacity": "650ml",
+    "material": "Tritan Plastic",
+    "price": 9.99,
+    "color": "Transparent",
+    "suitableFor": "cold",
+    "image": "https://via.placeholder.com/150?text=ClearSpring+650ml"
+  },
+  {
+    "id": 5,
+    "name": "ThermaHydrate",
+    "capacity": "1.2L",
+    "material": "Insulated Stainless Steel",
+    "price": 34.99,
+    "color": "Red",
+    "suitableFor": "hot & cold",
+    "image": "https://via.placeholder.com/150?text=ThermaHydrate+1.2L"
+  }
+]
